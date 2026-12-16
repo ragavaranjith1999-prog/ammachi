@@ -1,0 +1,34 @@
+/* home.css — home page specific styles */
+
+.featured-grid { display: grid; gap: var(--space-4); }
+@media (min-width: 600px) { .featured-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .featured-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.how-strip {
+  display: grid;
+  gap: var(--space-4);
+  text-align: center;
+}
+@media (min-width: 600px) { .how-strip { grid-template-columns: repeat(3, 1fr); } }
+.how-card {
+  background: var(--ivory);
+  border: 1px solid var(--gold-15);
+  border-radius: var(--radius-lg);
+  padding: var(--space-5) var(--space-4);
+  box-shadow: var(--shadow-sm);
+}
+.how-card .num {
+  display: inline-flex;
+  width: 44px; height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--maroon);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--text-lg);
+  margin-bottom: var(--space-3);
+}
+.how-card h3 { margin-bottom: var(--space-1); }
+.how-card p { font-size: var(--text-sm); color: var(--maroon-70); }

@@ -1,0 +1,24 @@
+{
+  "name": "Ammachi Kolukattai",
+  "short_name": "Ammachi",
+  "description": "Traditional Tamil kolukattai, soups and pulses — order online",
+  "start_url": "index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F3E6",
+  "theme_color": "#6D1B36",
+  "orientation": "portrait",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "assets/img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

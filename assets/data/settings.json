@@ -1,0 +1,39 @@
+{
+  "business": {
+    "name": "Ammachi Kolukattai",
+    "name_ta": "அம்மாச்சி கொழுக்கட்டை",
+    "category": "traditional food selling",
+    "tagline": "Traditional Tamil kolukattai, soups and pulses, made fresh every day"
+  },
+  "contact": {
+    "address": "Shop address placeholder — owner to update, Madurai, Tamil Nadu",
+    "phone": "+91-00000-00000",
+    "phonePlaceholder": true,
+    "hours": "Opening hours placeholder — owner to update (e.g. Mon–Sun 7:00 AM – 8:00 PM)",
+    "hoursPlaceholder": true
+  },
+  "location": {
+    "lat": 9.947167,
+    "lng": 78.129556,
+    "source": "9°56'49.8\"N 78°07'46.4\"E"
+  },
+  "delivery": {
+    "feePerKm": 12,
+    "rounding": "ceil",
+    "maxRadiusKm": null
+  },
+  "order": {
+    "minOrderValue": 200
+  },
+  "currency": {
+    "code": "INR",
+    "locale": "en-IN",
+    "symbol": "₹"
+  },
+  "timezone": "Asia/Kolkata",
+  "payments": [
+    { "id": "cod", "label": "Cash on Delivery" },
+    { "id": "upi", "label": "UPI (display only — no gateway in this demo)" }
+  ],
+  "siteUrl": "https://ammachikolukattai.example"
+}

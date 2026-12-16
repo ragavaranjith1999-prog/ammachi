@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/orders.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <div class="panel-head">
+        <h2>Orders</h2>
+        <div class="toolbar">
+          <select data-order-filter>
+            <option value="">All statuses</option>
+            <option value="Placed">Placed</option>
+            <option value="Accepted">Accepted</option>
+            <option value="Preparing">Preparing</option>
+            <option value="Out for delivery">Out for delivery</option>
+            <option value="Delivered">Delivered</option>
+            <option value="Rejected">Rejected</option>
+            <option value="Cancelled">Cancelled</option>
+          </select>
+          <input type="text" data-order-search placeholder="Search order ID / name / phone" style="max-width: 300px; width: 100%;">
+          <button type="button" class="btn btn--outline btn--sm" data-orders-refresh>Sync now</button>
+          <span class="text-muted" data-orders-sync-status style="font-size: var(--text-xs);"></span>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Customer</th>
+              <th>Status</th>
+              <th>Items</th>
+              <th class="num">Total</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody data-orders-tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shop Address</h2>
+          <p>9.947167, 78.129556<br>Madurai, Tamil Nadu</p>
+          <a href="../index.html" class="btn btn--outline">Open in Google Maps</a>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policy Links</h2>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a> |
+          <a href="#">Refund Policy</a>
+        </div>
+        <div>
+          <p>&copy; 2026 Ammachi Kolukattai. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

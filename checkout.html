@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/checkout.css">
+  <script type="module" defer src="assets/js/store.js"></script>
+  <script type="module" defer src="assets/js/i18n.js"></script>
+  <script type="module" defer src="assets/js/cart.js"></script>
+  <script type="module" defer src="assets/js/nav.js"></script>
+  <script type="module" defer src="assets/js/checkout.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header data-site-header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn hamburger" data-nav-toggle aria-expanded="false" aria-controls="drawer-nav" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <a class="logo-link" href="index.html" aria-label="Ammachi Kolukattai — home">
+        <img src="assets/img/logo.png" alt="Ammachi Kolukattai logo" width="44" height="44">
+        <span class="logo-text">Ammachi Kolukattai</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="offers.html">Offers &amp; Combo</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="cart.html" data-open-cart aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .6h9.7a1 1 0 0 0 1-.8L21 8H6"/></svg>
+          <span class="cart-badge is-hidden" data-cart-badge aria-hidden="true">0</span>
+        </a>
+        <a class="icon-btn" href="account.html" aria-label="Account">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </a>
+        <a class="btn btn--gold header-cta" href="menu.html">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav data-breadcrumbs></nav>
+
+    <div class="page-hero">
+      <h1>Checkout</h1>
+      <p class="lede">Delivery details, payment, and your final bill.</p>
+    </div>
+
+    <div class="checkout-layout">
+      <form class="panel" id="checkout-form-main" data-checkout-form novalidate>
+        <h2>Delivery details</h2>
+
+        <div class="field">
+          <label for="name">Full name</label>
+          <input type="text" id="name" data-field-name required aria-describedby="err-name" autocomplete="name">
+          <p class="field-error" id="err-name" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="phone">Mobile number</label>
+          <input type="tel" id="phone" data-field-phone required aria-describedby="err-phone"
+                 inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" autocomplete="tel">
+          <p class="hint">10-digit Indian mobile number, starting with 6–9.</p>
+          <p class="field-error" id="err-phone" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="address">Delivery address</label>
+          <textarea id="address" data-field-address required aria-describedby="err-address" rows="3"></textarea>
+          <p class="field-error" id="err-address" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="landmark">Landmark (optional)</label>
+          <input type="text" id="landmark" data-field-landmark>
+        </div>
+
+        <fieldset class="field" style="border:none;padding:0">
+          <legend style="font-weight:600;margin-bottom:var(--space-2)">Location & delivery fee</legend>
+          <div style="display:flex;gap:var(--space-3);flex-wrap:wrap;align-items:end">
+            <div style="flex:1;min-width:180px">
+              <label for="pin">Fee-check pin (distance from shop)</label>
+              <input type="text" id="pin" data-pin placeholder="e.g. 2.4 km" inputmode="decimal" aria-describedby="fee-note">
+            </div>
+            <button type="button" class="btn btn--outline btn-locate" data-use-location>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11a7 7 0 0 1 14 0c0 4.9-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Use my current location
+            </button>
+          </div>
+          <div class="fee-preview" data-fee-preview>
+            <p class="fee-line"><span>Delivery fee</span><span data-delivery-fee>Set your location</span></p>
+            <p class="fee-note" id="fee-note">Fee = ₹12 per km, straight-line from the shop, rounded up. If you type a distance instead of using location, the fee is approximate.</p>
+          </div>
+        </fieldset>
+
+        <fieldset class="field" style="border:none;padding:0">
+          <legend style="font-weight:600;margin-bottom:var(--space-2)">Payment</legend>
+          <div class="radio-card-group">
+            <label class="radio-card">
+              <input type="radio" name="payment" value="cod" checked>
+              <span><span class="rc-title">Cash on Delivery</span><br><span class="rc-sub">Pay in cash when your order arrives.</span></span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="payment" value="upi">
+              <span><span class="rc-title">UPI</span><br><span class="rc-sub">Display/selection only — no payment gateway in this demo. Pay via any UPI app on delivery.</span></span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label for="notes">Note for the shop (optional)</label>
+          <input type="text" id="notes" data-field-notes>
+        </div>
+      </form>
+
+      <aside class="cart-sidebar panel" aria-label="Order summary">
+        <h2 style="font-size:var(--text-lg);margin-bottom:var(--space-3)">Order summary</h2>
+        <div data-cart-lines></div>
+        <div class="bill-rows" style="margin-top:var(--space-3)">
+          <div class="bill-row"><span>Subtotal</span><span data-subtotal>₹0</span></div>
+          <div class="bill-row"><span>Delivery fee</span><span data-delivery-fee-side>—</span></div>
+          <div class="bill-row bill-row--total"><span>Total</span><span data-total>₹0</span></div>
+        </div>
+        <p class="min-order-msg pending" data-min-msg></p>
+
+        <div class="place-wrap">
+          <button type="submit" class="btn btn--primary btn--block" form="checkout-form-main" disabled data-place-order>Place order</button>
+          <p class="bill-note" style="margin-top:6px">You'll see the final bill before the order is sent.</p>
+        </div>
+      </aside>
+    </div>
+
+    <!-- Final bill confirmation (shown before redirect, JS toggles) -->
+    <div class="panel is-hidden" data-final-bill style="display:none;max-width:560px;margin:var(--space-6) auto;text-align:center">
+      <h2>Order placed!</h2>
+      <div class="bill-rows" style="margin-top:var(--space-3)">
+        <div class="bill-row"><span>Subtotal</span><span data-final-subtotal>₹0</span></div>
+        <div class="bill-row"><span>Delivery fee</span><span data-final-fee>₹0</span></div>
+        <div class="bill-row bill-row--total"><span>Total</span><span data-final-total>₹0</span></div>
+      </div>
+      <p style="margin-top:var(--space-4)">Redirecting to order tracking…</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Visit us</h2>
+          <address>
+            Shop address placeholder — owner to update<br>
+            Madurai, Tamil Nadu<br>
+            <span lang="ta">மதுரை, தமிழ்நாடு</span><br>
+            Coordinates: 9.947167, 78.129556
+          </address>
+          <p><a href="https://www.google.com/maps?q=9.947167,78.129556" rel="noopener">Open in Google Maps</a></p>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policies</h2>
+          <p><a href="#">Privacy policy</a><br><a href="#">Refund policy</a><br><a href="#">Terms</a></p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Ammachi Kolukattai. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="sr-live" role="status" aria-live="polite"></div>
+</body>
+</html>

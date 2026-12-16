@@ -1,0 +1,4 @@
+/* auth.css — login/signup pages */
+/* The .auth-card component lives in components.css; this file holds page tweaks. */
+
+.auth-alt { text-align: center; margin-top: var(--space-4); font-size: var(--text-sm); }

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Offers &amp; Combos — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/offers.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <div class="panel-head">
+        <h2>Offers &amp; Combos</h2>
+        <button type="button" class="btn btn--primary" data-add-offer>Add offer / combo</button>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Image</th>
+              <th>Title</th>
+              <th class="num">Original</th>
+              <th class="num">Offer</th>
+              <th>Discount</th>
+              <th>Promo code</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody data-offer-tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Offer modal -->
+  <div class="modal" data-offer-modal style="display:none" role="dialog" aria-modal="true" aria-labelledby="offer-modal-title">
+    <div class="modal-scrim" data-modal-scrim></div>
+    <div class="modal-card">
+      <h2 id="offer-modal-title" style="margin-bottom:10px">Add offer / combo</h2>
+      <form data-offer-form class="form-grid">
+        <input type="hidden" name="id" id="offer-id">
+        <div class="field span-2">
+          <label class="field-label" for="offer-title">Offer / combo title</label>
+          <input type="text" name="title" id="offer-title" required placeholder="e.g. Family Kolukattai Combo">
+        </div>
+        <div class="field span-2">
+          <label class="field-label" for="offer-title_ta">Tamil title (optional)</label>
+          <input type="text" name="title_ta" id="offer-title_ta" placeholder="e.g. குடும்ப கொழுக்கட்டை கலவை">
+        </div>
+        <div class="field span-2">
+          <label class="field-label" for="offer-description">Description</label>
+          <textarea name="description" id="offer-description" required placeholder="Combo items, discount details..."></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-original-price">Original price (₹)</label>
+          <input type="number" name="originalPrice" id="offer-original-price" min="0" step="1" placeholder="e.g. 200">
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-price">Offer price (₹)</label>
+          <input type="number" name="offerPrice" id="offer-price" min="0" step="1" placeholder="e.g. 170">
+        </div>
+        <div class="field span-2">
+          <label class="field-label" for="offer-discount">Discount details (optional)</label>
+          <input type="text" name="discountText" id="offer-discount" placeholder="e.g. 15% OFF or Save ₹30">
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-code">Promo code (optional)</label>
+          <input type="text" name="code" id="offer-code" placeholder="e.g. AMMACHI10">
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-validity">Validity</label>
+          <input type="text" name="validity" id="offer-validity" placeholder="e.g. Valid on weekends">
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-image">Image path</label>
+          <input type="text" name="image" id="offer-image" list="offer-img-list" value="assets/img/placeholder-combo.jpg" required>
+          <datalist id="offer-img-list">
+            <option value="assets/img/placeholder-combo.jpg"></option>
+            <option value="assets/img/placeholder-hero.jpg"></option>
+            <option value="assets/img/placeholder-pidi-kolukattai.jpg"></option>
+            <option value="assets/img/placeholder-rice-flour-kolukattai.jpg"></option>
+          </datalist>
+        </div>
+        <div class="field">
+          <label class="field-label" for="offer-status">Status</label>
+          <select name="status" id="offer-status">
+            <option value="active">Active (live)</option>
+            <option value="draft">Draft</option>
+          </select>
+        </div>
+        <div class="span-2" style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px;">
+          <button type="button" class="btn btn--outline" data-modal-cancel>Cancel</button>
+          <button type="submit" class="btn btn--primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

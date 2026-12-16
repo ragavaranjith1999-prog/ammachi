@@ -1,0 +1,62 @@
+/* menu.css — menu page layout */
+
+.menu-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.menu-layout > * { min-width: 0; }
+@media (min-width: 1024px) {
+  .menu-layout { grid-template-columns: 1fr 300px; }
+  .menu-layout .cart-sidebar {
+    position: sticky;
+    top: calc(var(--header-h) + var(--space-3));
+  }
+}
+.menu-toolbar {
+  display: flex;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: var(--space-3);
+}
+
+.menu-grid { display: grid; gap: var(--space-4); }
+@media (min-width: 600px) { .menu-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .menu-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1280px) { .menu-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.cat-section { margin-bottom: var(--space-6); scroll-margin-top: calc(var(--header-h) + 70px); }
+.cat-section > h2 {
+  margin-bottom: var(--space-3);
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+.cat-section > h2 .lang-ta { font-size: var(--text-xl); }
+.cat-section > h2 .en { color: var(--maroon-70); font-size: var(--text-md); font-weight: 600; font-family: var(--font-body); }
+
+/* Weekday disclosure for soups/pulses */
+.week-disclosure { margin-top: var(--space-3); }
+.week-disclosure summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--maroon-70);
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius-sm);
+  display: inline-block;
+}
+.week-disclosure summary:hover { background: var(--gold-08); }
+.week-table {
+  width:100%;
+  font-size: var(--text-sm);
+  border-collapse: collapse;
+  margin-top: var(--space-2);
+  min-width: 420px;
+}
+.week-table th, .week-table td {
+  text-align: left;
+  padding: var(--space-2) var(--space-3);
+  border-bottom: 1px solid var(--gold-15);
+}
+.week-table .today-row { background: var(--gold-08); font-weight: 700; }
+
+.cart-sidebar .panel { margin-bottom: 0; }

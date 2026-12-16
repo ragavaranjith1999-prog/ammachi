@@ -1,0 +1,17 @@
+{
+  "offers": [
+    {
+      "id": "combo-draft-1",
+      "title": "Family Kolukattai Combo (DRAFT)",
+      "title_ta": "குடும்ப கொழுக்கட்டை கலவை",
+      "description": "Draft placeholder combo for the owner to replace. Example: 10 assorted kolukattai + 2 today's soups at a combo price.",
+      "originalPrice": 200,
+      "offerPrice": 170,
+      "discountText": "15% OFF",
+      "image": "assets/img/placeholder-combo.jpg",
+      "validity": "Validity placeholder — owner to set",
+      "code": "AMMACHI10",
+      "status": "draft"
+    }
+  ]
+}

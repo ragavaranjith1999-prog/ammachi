@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign up — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/checkout.css">
+  <link rel="stylesheet" href="assets/css/offers.css">
+  <link rel="stylesheet" href="assets/css/account.css">
+  <link rel="stylesheet" href="assets/css/auth.css">
+  <script type='module' defer src="assets/js/store.js"></script>
+  <script type='module' defer src="assets/js/i18n.js"></script>
+  <script type='module' defer src="assets/js/cart.js"></script>
+  <script type='module' defer src="assets/js/nav.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header data-site-header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn hamburger" data-nav-toggle aria-expanded="false" aria-controls="drawer-nav" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <a class="logo-link" href="index.html" aria-label="Ammachi Kolukattai — home">
+        <img src="assets/img/logo.png" alt="Ammachi Kolukattai logo" width="44" height="44">
+        <span class="logo-text">Ammachi Kolukattai</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="offers.html">Offers & Combo</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="cart.html" data-open-cart aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .6h9.7a1 1 0 0 0 1-.8L21 8H6"/></svg>
+          <span class="cart-badge is-hidden" data-cart-badge aria-hidden="true">0</span>
+        </a>
+        <a class="icon-btn" href="account.html" aria-label="Account menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </a>
+        <a class="btn btn--gold header-cta" href="menu.html">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav data-breadcrumbs></nav>
+    <section class="page-hero reveal">
+      <div class="page-hero__inner" style="background: linear-gradient(160deg, var(--cream), var(--ivory)); border-bottom: 1px solid var(--gold-15); padding-block: var(--space-6); margin-bottom: var(--space-5);">
+        <h1>Create account</h1>
+        <p class="lede">Track orders and save addresses.</p>
+      </div>
+    </section>
+
+    <div class="auth-card">
+      <form data-signup-form>
+        <div class="field" style="margin-bottom: var(--space-4);">
+          <label for="name" class="field-label">Name</label>
+          <input type="text" id="name" class="field" aria-describedby="err-name" required>
+          <div class="field-error" id="err-name" style="display: none;"></div>
+        </div>
+
+        <div class="field" style="margin-bottom: var(--space-4);">
+          <label for="contact" class="field-label">Mobile or Email</label>
+          <input type="text" id="contact" class="field" aria-describedby="err-contact" required>
+          <div class="field-error" id="err-contact" style="display: none;"></div>
+        </div>
+ 
+        <div class="field" style="margin-bottom: var(--space-4);">
+          <label for="password" class="field-label">Password</label>
+          <input type="password" id="password" class="field" aria-describedby="err-password" required>
+          <div class="field-error" id="err-password" style="display: none;"></div>
+        </div>
+
+        <button type="submit" class="btn btn--primary" style="width: 100%;">Create account</button>
+      </form>
+
+      <p class="auth-alt" style="text-align: center; margin-top: var(--space-4); font-size: var(--text-sm);">
+        Already have an account? <a href="login.html">Log in</a>
+      </p>
+
+      <p class="notice" style="border: 1.5px solid var(--gold-30); background: var(--gold-08); border-radius: var(--radius-md); padding: var(--space-3) var(--space-4); font-size: var(--text-sm); margin-top: var(--space-5);">
+        <strong>Client-side demo auth:</strong> Accounts are stored locally in your browser (hashed with SHA-256 + salt). Do not use a real password here.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shop Address</h2>
+          <p>9.947167, 78.129556<br>Madurai, Tamil Nadu</p>
+          <a href="https://www.google.com/maps?q=9.947167,78.129556" target="_blank" class="btn btn--outline">Open in Google Maps</a>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policy Links</h2>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a> |
+          <a href="#">Refund Policy</a>
+        </div>
+        <div>
+          <p>&copy; 2026 Ammachi Kolukattai. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type='module' defer src="assets/js/auth.js"></script>
+  <script type='module' defer src="assets/js/signup.js"></script>
+  <script type='module' defer src="assets/js/cart.js"></script>
+  <script type='module' defer src="assets/js/nav.js"></script>
+</body>
+</html>

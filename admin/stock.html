@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/stock.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <div class="panel-head">
+        <h2>Daily Stock</h2>
+        <div class="toolbar">
+          <label for="stock-date">Date (IST)</label>
+          <input type="date" id="stock-date" data-stock-date>
+          <button type="button" class="btn btn--outline btn--sm" data-stock-copy-yesterday>Copy from yesterday</button>
+          <button type="button" class="btn btn--outline btn--sm" data-stock-set-defaults>Set all to default</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th></th><th>Tamil</th><th>English</th><th class="num">Price</th><th class="num">Stock</th></tr>
+          </thead>
+          <tbody data-stock-tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

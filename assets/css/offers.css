@@ -1,0 +1,33 @@
+/* offers.css — offers page */
+
+.offers-grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-4); }
+.offers-grid > * { min-width: 0; }
+@media (min-width: 600px) { .offers-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1024px) { .offers-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.offer-pricing {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+  margin-top: var(--space-2);
+}
+.offer-price-new {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  font-weight: 700;
+  color: var(--maroon);
+}
+.offer-price-old {
+  font-size: var(--text-md);
+  color: var(--maroon-70);
+  text-decoration: line-through;
+}
+.offer-discount-chip {
+  background: var(--maroon);
+  color: var(--ivory);
+  font-size: var(--text-xs);
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: var(--radius-pill);
+}

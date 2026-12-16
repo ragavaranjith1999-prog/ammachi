@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/login.js"></script>
+</head>
+<body class="admin-body">
+  <main>
+    <div class="admin-login-card">
+      <h2 style="text-align:center; margin-bottom: var(--space-4); font-family: var(--font-display); font-weight: 700; color: var(--maroon);">
+        Admin Console
+      </h2>
+      <p class="notice" style="text-align:center; font-size: var(--text-sm); margin-bottom: var(--space-5);">
+        Demo account: <strong>admin</strong> / <strong>changeme</strong><br>
+        <strong>Change this password before going live!</strong>
+      </p>
+      <form data-admin-login-form>
+        <div class="field">
+          <label class="field-label">Username</label>
+          <input type="text" id="admin-user" class="field" value="admin" required>
+        </div>
+        <div class="field" style="margin-top: var(--space-2);">
+          <label class="field-label">Password</label>
+          <input type="password" id="admin-pass" class="field" value="changeme" required>
+          <div class="field-error" id="err-admin-pass"></div>
+        </div>
+        <button type="submit" class="btn btn--primary btn--block" style="margin-top: var(--space-4);">Log in</button>
+      </form>
+      <p style="text-align:center; margin-top: var(--space-4); font-size: var(--text-sm);">
+        <a href="../index.html" style="color: var(--maroon);">&larr; Back to site</a>
+      </p>
+    </div>
+  </main>
+</body>
+</html>

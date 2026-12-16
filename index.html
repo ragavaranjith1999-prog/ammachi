@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ammachi Kolukattai — Traditional Tamil Food</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/checkout.css">
+  <link rel="stylesheet" href="assets/css/offers.css">
+  <link rel="stylesheet" href="assets/css/account.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+  <script type="module" defer src="assets/js/store.js"></script>
+  <script type="module" defer src="assets/js/i18n.js"></script>
+  <script type='module' defer src="assets/js/cart.js"></script>
+  <script type='module' defer src="assets/js/nav.js"></script>
+  <script type='module' defer src="assets/js/home.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header data-site-header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn hamburger" data-nav-toggle aria-expanded="false" aria-controls="drawer-nav" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <a class="logo-link" href="index.html" aria-label="Ammachi Kolukattai — home">
+        <img src="assets/img/logo.png" alt="Ammachi Kolukattai logo" width="44" height="44">
+        <span class="logo-text">Ammachi Kolukattai</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html" class="is-active"></a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="offers.html">Offers & Combo</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="cart.html" data-open-cart aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .6h9.7a1 1 0 0 0 1-.8L21 8H6"/></svg>
+          <span class="cart-badge is-hidden" data-cart-badge aria-hidden="true">0</span>
+        </a>
+        <a class="icon-btn" href="account.html" aria-label="Account menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </a>
+        <a class="btn btn--gold header-cta" href="menu.html">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+
+    <!-- Hero Carousel -->
+    <div class="page-hero" data-carousel>
+      <div class="carousel-track">
+        <div class="carousel-slide" data-carousel-slide>
+          <div class="carousel-slide__bg" style="background-image: url('assets/img/hero1.jpg');"></div>
+          <div class="carousel-slide__inner">
+            <div class="carousel-copy">
+              <h1>Welcome to Ammachi Kolukattai</h1>
+              <p class="slide-kicker">Taste Tradition, Made Fresh Daily</p>
+              <a class="btn btn--primary" href="menu.html">Order Now</a>
+            </div>
+            <div class="carousel-art">
+              <div class="float-card">
+                <img src="assets/img/placeholder-pidi-kolukattai.jpg" alt="Pidi Kolukattai" width="300" height="300" loading="lazy">
+                <figcaption>Fresh Kolukattai</figcaption>
+              </div>
+            </div>
+            </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Today's Special Strip -->
+    <section class="special-strip" data-todays-special aria-label="Today's special">
+      <article class="special-card">
+        <img src="assets/img/placeholder-horse-gram-soup.jpg" alt="Horse gram soup" width="88" height="88" loading="lazy">
+        <div>
+          <span class="chip chip--today">Today</span>
+          <h3><span lang="ta">ஞாயிறு கொள்ளு சூப்</span> Horse gram soup</h3>
+          <p>Warming kollu soup, served on Sundays.</p>
+          <p class="price">₹15</p>
+          <div data-card-control="soup-sun" style="margin-left:auto"></div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Info Strip -->
+    <section class="info-strip" style="text-align:center; padding: var(--space-3) var(--space-4);">
+      <p><strong>Minimum order ₹200 · Delivery ₹12 per km</strong></p>
+    </section>
+
+    <!-- Featured Items -->
+    <section style="margin-top: var(--space-6);">
+      <h2 style="text-align:center; margin-bottom: var(--space-4);">Featured Items</h2>
+      <div class="grid featured-grid">
+        <article class="product-card tilt-scene reveal" data-product-card>
+          <div class="product-card__media">
+            <img src="assets/img/placeholder-rice-flour-kolukattai.jpg" alt="Rice flour kolukattai" width="400" height="300" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__names">
+              <div class="ta lang-ta">அரிசி மாவு கொழுக்கட்டை</div>
+              <div class="en">Rice flour kolukattai</div>
+            </div>
+            <div class="product-card__desc">Soft steamed rice-flour dumplings, made fresh each morning.</div>
+            <div class="product-card__foot">
+              <span class="price">₹15</span>
+              <div data-card-control="kol-rice" style="margin-left:auto"></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card tilt-scene reveal" data-product-card>
+          <div class="product-card__media">
+            <img src="assets/img/placeholder-ragi-kolukattai.jpg" alt="Finger millet kolukattai" width="400" height="300" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__names">
+              <div class="ta lang-ta">கேப்பை கொழுக்கட்டை</div>
+              <div class="en">Finger millet (ragi) kolukattai</div>
+            </div>
+            <div class="product-card__desc">Earthy keppai dumplings, steamed in the traditional way.</div>
+            <div class="product-card__foot">
+              <span class="price">₹20</span>
+              <div data-card-control="kol-ragi" style="margin-left:auto"></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card tilt-scene reveal" data-product-card>
+          <div class="product-card__media">
+            <img src="assets/img/placeholder-black-kavuni-kolukattai.jpg" alt="Black kavuni kolukattai" width="400" height="300" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__names">
+              <div class="ta lang-ta">கருப்பு கவுனி கொழுக்கட்டை</div>
+              <div class="en">Black kavuni kolukattai</div>
+            </div>
+            <div class="product-card__desc">Deep-purple black kavuni rice dumplings, rich and aromatic.</div>
+            <div class="product-card__foot">
+              <span class="price">₹25</span>
+              <div data-card-control="kol-kavuni" style="margin-left:auto"></div>
+            </div>
+          </div>
+        </article>
+        <article class="product-card tilt-scene reveal" data-product-card>
+          <div class="product-card__media">
+            <img src="assets/img/placeholder-mappillai-samba-kolukattai.jpg" alt="Mappillai samba kolukattai" width="400" height="300" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <div class="product-card__names">
+              <div class="ta lang-ta">மாப்பிள்ளை சம்பா கொழுக்கட்டை</div>
+              <div class="en">Mappillai samba kolukattai</div>
+            </div>
+            <div class="product-card__desc">Heirloom Mappillai Samba rice dumplings with a nutty bite.</div>
+            <div class="product-card__foot">
+              <span class="price">₹25</span>
+              <div data-card-control="kol-mappillai" style="margin-left:auto"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shop Address</h2>
+          <p>9.947167, 78.129556<br>Madurai, Tamil Nadu</p>
+          <a href="https://www.google.com/maps?q=9.947167,78.129556" target="_blank" class="btn btn--outline">Open in Google Maps</a>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policy Links</h2>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a> |
+          <a href="#">Refund Policy</a>
+        </div>
+        <div>
+          <p>&copy; 2026 Ammachi Kolukattai. All rights reserved.</p>
+        </div>
+      </div>
+      
+    </div>
+  </footer>
+
+  <script type="module" defer src="assets/js/store.js"></script>
+  <script type="module" defer src="assets/js/i18n.js"></script>
+  <script type='module' defer src="assets/js/cart.js"></script>
+  <script type='module' defer src="assets/js/nav.js"></script>
+  <script type='module' defer src="assets/js/home.js"></script>
+</body>
+</html>

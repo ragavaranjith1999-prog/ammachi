@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://ammachikolukattai.example/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://ammachikolukattai.example/menu.html</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://ammachikolukattai.example/product.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ammachikolukattai.example/offers.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ammachikolukattai.example/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ammachikolukattai.example/cart.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ammachikolukattai.example/checkout.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://ammachikolukattai.example/order.html</loc><changefreq>daily</changefreq><priority>0.7</priority></url>
+  <url><loc>https://ammachikolukattai.example/login.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ammachikolukattai.example/signup.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ammachikolukattai.example/account.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://ammachikolukattai.example/404.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+</urlset>

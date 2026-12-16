@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/products.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <div class="panel-head">
+        <h2>Products</h2>
+        <div class="toolbar" style="margin-bottom:0">
+          <select data-prod-filter aria-label="Filter products">
+            <option value="all">All products</option>
+            <option value="specials">Daily Special Items only</option>
+          </select>
+          <button type="button" class="btn btn--primary" data-add-product>Add product</button>
+        </div>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr>
+              <th>Image</th>
+              <th>Tamil</th>
+              <th>English</th>
+              <th class="num">Price</th>
+              <th class="num">Stock</th>
+              <th>Daily Special</th>
+              <th>Active</th>
+              <th>Featured</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody data-product-tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Product modal -->
+  <div class="modal" data-product-modal style="display:none" role="dialog" aria-modal="true" aria-labelledby="prod-modal-title">
+    <div class="modal-scrim" data-modal-scrim></div>
+    <div class="modal-card">
+      <h2 id="prod-modal-title" style="margin-bottom:10px">Add product</h2>
+      <form data-product-form class="form-grid">
+        <input type="hidden" name="id" id="prod-id">
+        <div class="field">
+          <label class="field-label" for="prod-name_ta">Tamil name</label>
+          <input type="text" name="name_ta" id="prod-name_ta" required>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-name_en">English name</label>
+          <input type="text" name="name_en" id="prod-name_en" required>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-description">Description</label>
+          <textarea name="description" id="prod-description"></textarea>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-price">Price (₹)</label>
+          <input type="number" name="price" id="prod-price" min="1" step="1" required>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-category">Category</label>
+          <select name="category" id="prod-category" required></select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-image">Image path</label>
+          <input type="text" name="image" id="prod-image" list="img-list" required>
+          <datalist id="img-list"></datalist>
+          <p class="hint">Choose from assets/img/ or type a path.</p>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-weekday">Weekday (soups/pulses only)</label>
+          <select name="weekday" id="prod-weekday">
+            <option value="">— none —</option>
+            <option value="0">Sunday (0)</option>
+            <option value="1">Monday (1)</option>
+            <option value="2">Tuesday (2)</option>
+            <option value="3">Wednesday (3)</option>
+            <option value="4">Thursday (4)</option>
+            <option value="5">Friday (5)</option>
+            <option value="6">Saturday (6)</option>
+          </select>
+        </div>
+        <div class="field">
+          <label class="field-label" for="prod-stock_default">Default daily stock</label>
+          <input type="number" name="stock_default" id="prod-stock_default" min="0" step="1" value="20" required>
+        </div>
+        <div class="field">
+          <div class="checkbox-row">
+            <input type="checkbox" name="active" id="prod-active" checked>
+            <label for="prod-active">Active</label>
+          </div>
+          <div class="checkbox-row">
+            <input type="checkbox" name="featured" id="prod-featured">
+            <label for="prod-featured">Featured</label>
+          </div>
+        </div>
+        <div class="span-2" style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px;">
+          <button type="button" class="btn btn--outline" data-modal-cancel>Cancel</button>
+          <button type="submit" class="btn btn--primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shop Address</h2>
+          <p>9.947167, 78.129556<br>Madurai, Tamil Nadu</p>
+          <a href="../index.html" class="btn btn--outline">Open in Google Maps</a>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policy Links</h2>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a> |
+          <a href="#">Refund Policy</a>
+        </div>
+        <div>
+          <p>&copy; 2026 Ammachi Kolukattai. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

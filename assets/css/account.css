@@ -1,0 +1,46 @@
+/* account.css — account page panels */
+
+.account-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.account-layout > * { min-width: 0; }
+@media (min-width: 900px) {
+  .account-layout { grid-template-columns: 300px 1fr; }
+  .account-nav { position: sticky; top: calc(var(--header-h) + var(--space-3)); }
+}
+.account-nav { display: grid; gap: var(--space-2); }
+.account-nav a {
+  display: block;
+  padding: var(--space-3);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  font-weight: 600;
+  border: 1px solid var(--gold-15);
+  background: var(--ivory);
+}
+.account-nav a:hover, .account-nav a[aria-current="true"] { background: var(--gold-08); border-color: var(--gold-30); }
+
+.order-history-item {
+  border: 1px solid var(--gold-15);
+  border-radius: var(--radius-md);
+  padding: var(--space-4);
+  margin-bottom: var(--space-3);
+  background: var(--ivory);
+}
+.order-history-item .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+.address-card {
+  border: 1px solid var(--gold-15);
+  border-radius: var(--radius-md);
+  padding: var(--space-3) var(--space-4);
+  margin-bottom: var(--space-3);
+  background: var(--ivory);
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-3);
+  align-items: center;
+  flex-wrap: wrap;
+}

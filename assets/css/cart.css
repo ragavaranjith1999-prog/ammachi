@@ -1,0 +1,4 @@
+/* cart.css — cart page */
+/* Core cart components (.cart-line, .progress-track, .bill-rows) live in components.css. */
+
+.cart-head-row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); flex-wrap: wrap; margin-bottom: var(--space-4); }

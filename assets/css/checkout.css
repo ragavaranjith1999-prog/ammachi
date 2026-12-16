@@ -1,0 +1,23 @@
+/* checkout.css — checkout and order pages */
+
+.checkout-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--space-5); align-items: start; }
+.checkout-layout > * { min-width: 0; }
+@media (min-width: 1024px) {
+  .checkout-layout { grid-template-columns: 1.6fr 1fr; }
+  .checkout-layout .cart-sidebar { position: sticky; top: calc(var(--header-h) + var(--space-3)); }
+}
+
+.btn-locate { display: flex; align-items: center; gap: var(--space-2); }
+
+.fee-preview { margin-top: var(--space-2); }
+.fee-preview .fee-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: var(--text-sm);
+  padding: var(--space-2) var(--space-3);
+  background: var(--gold-08);
+  border-radius: var(--radius-sm);
+}
+.fee-preview .fee-note { font-size: var(--text-xs); color: var(--maroon-70); margin-top: 3px; }
+
+.place-wrap { margin-top: var(--space-4); }

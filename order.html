@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Order Tracking — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/order.css">
+  <link rel="stylesheet" href="assets/css/cart.css">
+  <link rel="stylesheet" href="assets/css/menu.css">
+  <link rel="stylesheet" href="assets/css/checkout.css">
+  <script type="module" defer src="assets/js/store.js"></script>
+  <script type="module" defer src="assets/js/i18n.js"></script>
+  <script type="module" defer src="assets/js/cart.js"></script>
+  <script type="module" defer src="assets/js/nav.js"></script>
+  <script type="module" defer src="assets/js/order.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header data-site-header class="site-header">
+    <div class="container header-inner">
+      <button type="button" class="icon-btn hamburger" data-nav-toggle aria-expanded="false" aria-controls="drawer-nav" aria-label="Open navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+      <a class="logo-link" href="index.html" aria-label="Ammachi Kolukattai — home">
+        <img src="assets/img/logo.png" alt="Ammachi Kolukattai logo" width="44" height="44">
+        <span class="logo-text">Ammachi Kolukattai</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="offers.html">Offers & Combo</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a class="icon-btn" href="cart.html" data-open-cart aria-label="Open cart">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.6"/><circle cx="17" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .6h9.7a1 1 0 0 0 1-.8L21 8H6"/></svg>
+          <span class="cart-badge is-hidden" data-cart-badge aria-hidden="true">0</span>
+        </a>
+        <a class="icon-btn" href="account.html" aria-label="Account menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+        </a>
+        <a class="btn btn--gold header-cta" href="menu.html">Order Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <nav data-breadcrumbs></nav>
+
+    <section class="page-hero">
+      <h1>Order Tracking</h1>
+      <p class="lede">Track your order in real time. Status updates automatically.</p>
+    </section>
+
+    <div class="panel order-header-panel">
+      <div class="order-top-row">
+        <div>
+          <h2 data-order-id style="margin-bottom: var(--space-1);">Order</h2>
+          <p class="text-muted" data-order-date style="font-size: var(--text-sm);"></p>
+        </div>
+        <span class="order-status-chip" data-order-status-chip>Placed</span>
+      </div>
+
+      <div class="order-refresh-bar" aria-live="polite">
+        <span class="order-spinner" data-order-spinner hidden aria-hidden="true"></span>
+        <span data-order-refresh-status>Checking order status…</span>
+        <button type="button" class="btn btn--outline btn--sm" data-order-refresh style="margin-left:auto">Refresh now</button>
+      </div>
+
+      <ul class="timeline" data-order-timeline></ul>
+
+      <h3 style="margin-top: var(--space-5); margin-bottom: var(--space-2);">Ordered Items</h3>
+      <ul data-order-items></ul>
+
+      <h3 style="margin-bottom: var(--space-2);">Bill Summary</h3>
+      <div class="bill-rows">
+        <div class="bill-row">
+          <span class="bill-label">Subtotal</span>
+          <span class="bill-value" data-order-subtotal>₹0</span>
+        </div>
+        <div class="bill-row">
+          <span class="bill-label">Delivery fee</span>
+          <span class="bill-value" data-order-fee>₹0</span>
+        </div>
+        <div class="bill-row bill-row--total">
+          <span class="bill-label">Total</span>
+          <span class="bill-value" data-order-total-line>₹0</span>
+        </div>
+      </div>
+
+      <h3 style="margin-top: var(--space-5); margin-bottom: var(--space-2);">Customer &amp; Delivery Details</h3>
+      <div class="order-meta-grid">
+        <p><strong>Customer:</strong> <span data-order-customer>—</span></p>
+        <p><strong>Contact:</strong> <span data-order-phone>—</span></p>
+        <p><strong>Payment:</strong> <span data-order-payment>—</span></p>
+        <p><strong>Address:</strong> <span data-order-address>—</span></p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Shop Address</h2>
+          <p>9.947167, 78.129556<br>Madurai, Tamil Nadu</p>
+          <a href="https://www.google.com/maps?q=9.947167,78.129556" target="_blank" class="btn btn--outline">Open in Google Maps</a>
+        </div>
+        <div>
+          <h2>Hours</h2>
+          <p>Opening hours placeholder — owner to update</p>
+        </div>
+        <div>
+          <h2>Policy Links</h2>
+          <a href="#">Privacy Policy</a> |
+          <a href="#">Terms of Service</a> |
+          <a href="#">Refund Policy</a>
+        </div>
+        <div>
+          <p>&copy; 2026 Ammachi Kolukattai. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" defer src="assets/js/store.js"></script>
+  <script type="module" defer src="assets/js/i18n.js"></script>
+  <script type="module" defer src="assets/js/cart.js"></script>
+  <script type="module" defer src="assets/js/nav.js"></script>
+  <script type="module" defer src="assets/js/order.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/dashboard.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <h2>Today's Dashboard</h2>
+      <div class="stat-grid" data-stat-grid></div>
+    </section>
+
+    <section class="panel reveal">
+      <h2>Pending Orders (need action)</h2>
+      <ul class="dash-list" data-pending-list></ul>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,29 @@
+/* product.css — product detail page */
+/* Core product card components live in components.css. */
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-5);
+  margin-top: var(--space-4);
+  align-items: start;
+}
+.detail-layout > * { min-width: 0; }
+.detail-media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--gold-30);
+  background: var(--cream);
+  box-shadow: var(--shadow-md);
+}
+.detail-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+@media (min-width: 768px) {
+  .detail-layout {
+    grid-template-columns: 1.05fr 1fr;
+    gap: var(--space-6);
+  }
+}

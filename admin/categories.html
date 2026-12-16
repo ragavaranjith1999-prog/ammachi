@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categories — Admin — Ammachi Kolukattai</title>
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/admin.css">
+  <script type="module" defer src="../assets/js/store.js"></script>
+  <script type="module" defer src="../assets/js/i18n.js"></script>
+  <script type="module" defer src="../assets/js/admin/common.js"></script>
+  <script type="module" defer src="../assets/js/admin/categories.js"></script>
+</head>
+<body class="admin-body">
+  <header class="admin-header">
+    <div class="container">
+      <div class="brand" data-admin-brand></div>
+      <nav class="admin-nav" data-admin-nav></nav>
+      <div class="spacer"></div>
+      <a href="../index.html" class="admin-logout" data-admin-logout>← Site</a>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel reveal">
+      <div class="panel-head">
+        <h2>Categories</h2>
+        <button type="button" class="btn btn--primary" data-add-cat>Add category</button>
+      </div>
+      <div class="table-wrap">
+        <table class="table">
+          <thead>
+            <tr><th>Order</th><th>Tamil</th><th>English</th><th>Visible</th><th>Weekday rotation</th><th>Products</th><th>Actions</th></tr>
+          </thead>
+          <tbody data-cat-tbody></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <!-- Category modal -->
+  <div class="modal" data-cat-modal style="display:none" role="dialog" aria-modal="true" aria-labelledby="cat-modal-title">
+    <div class="modal-scrim" data-modal-scrim></div>
+    <div class="modal-card">
+      <h2 id="cat-modal-title" style="margin-bottom:10px">Add category</h2>
+      <form data-cat-form>
+        <input type="hidden" name="id" id="cat-id">
+        <div class="field">
+          <label class="field-label">Tamil name</label>
+          <input type="text" name="name_ta" id="cat-name_ta" class="field" required>
+        </div>
+        <div class="field">
+          <label class="field-label">English name</label>
+          <input type="text" name="name_en" id="cat-name_en" class="field" required>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label class="field-label">Order</label>
+            <input type="number" name="order" id="cat-order" class="field" min="1" value="1" required>
+          </div>
+          <div class="field">
+            <label class="field-label">Visible</label>
+            <select name="visible" id="cat-visible" class="field">
+              <option value="true">Yes</option>
+              <option value="false">No</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label class="field-label">Weekday rotation (soup/pulse)</label>
+          <input type="checkbox" name="weekdayRotation" id="cat-weekdayRotation">
+        </div>
+        <div style="display:flex;gap:10px;justify-content:flex-end;margin-top:16px">
+          <button type="button" class="btn btn--outline" data-modal-cancel>Cancel</button>
+          <button type="submit" class="btn btn--primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
