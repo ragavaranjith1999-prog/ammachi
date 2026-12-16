@@ -5,8 +5,8 @@
  * Supabase Dashboard -> Project Settings -> API
  */
 export const SUPABASE_CONFIG = {
-  url: '',     // e.g. 'https://xyzcompany.supabase.co'
-  anonKey: ''  // e.g. 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'
+  url: 'https://lorgoyyycprekjeckggy.supabase.co',     // e.g. 'https://xyzcompany.supabase.co'
+  anonKey: 'sb_publishable_3oBS3-cqnRGUpFKS9LnE7w_uUPheslS'  // e.g. 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...'
 };
 
 export function isSupabaseConfigured() {
